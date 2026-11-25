@@ -1,0 +1,15 @@
+.env
+session.json
+token.json
+client_secret.json
+scratch/
+logs/
+__pycache__/
+*.pyc
+clients/*.docx
+clients/*.pdf
+!.gitkeep
+# Runtime state (recreated by the demo / scrape runs):
+recruiters.csv
+email_sent_history.csv
+analytics_report.html

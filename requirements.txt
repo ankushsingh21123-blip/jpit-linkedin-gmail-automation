@@ -1,0 +1,18 @@
+# C2C pipeline dependencies (spec 6.1).
+# Python 3.10+. On Windows, Microsoft Word is needed for docx2pdf;
+# on Linux/macOS, LibreOffice (soffice) is used instead when available.
+
+playwright>=1.40.0        # LinkedIn browser automation (login + scrape)
+python-dotenv>=1.0.0      # .env loading (a built-in fallback exists too)
+python-docx>=1.0.0        # resume structure extraction + style-preserving rewrite
+requests>=2.31.0          # Gemini / Groq / OpenRouter API calls
+pandas>=2.0.0             # optional: CSV analysis helpers
+beautifulsoup4>=4.12.0    # optional: HTML parsing helpers
+rich>=13.0.0              # optional: nicer CLI output
+
+# Optional, only needed for specific paths:
+# pdf2docx>=0.5.6          # convert a PDF resume to .docx first
+# docx2pdf>=0.1.8          # Windows only: Word COM conversion .docx -> PDF
+# pypdf>=3.17.0            # optional: PDF text extraction
+
+# After installing: playwright install chromium

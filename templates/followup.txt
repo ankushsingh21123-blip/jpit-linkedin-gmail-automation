@@ -1,0 +1,11 @@
+Hi {recruiter_name},
+
+I wanted to follow up on my email below about the {role} position.
+
+{value_prop}
+
+If the role is still open I would appreciate a brief call at your convenience. My resume is attached again for reference.
+
+Thank you,
+{candidate_name}
+{candidate_email} | {candidate_phone}

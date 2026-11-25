@@ -1,0 +1,14 @@
+Hi {recruiter_name},
+
+I came across your post for a {role} position and wanted to reach out directly.
+
+{hook}
+
+A little about me: {candidate_summary} I am available {availability} and happy to share more details, code samples, or references on request.
+
+My tailored resume is attached. I would love a short call to discuss how I can help your team.
+
+Thank you for your time,
+{candidate_name}
+{candidate_email} | {candidate_phone}
+{candidate_linkedin}
