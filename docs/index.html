@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Outreach history review</title>
+<style>
+*{box-sizing:border-box}
+body{background:#101924;color:#edf2f6;font:16px/1.55 system-ui,sans-serif;margin:0;padding:clamp(16px,5vw,64px)}
+main{max-width:960px;margin:auto;overflow-wrap:anywhere}
+small{color:#96e8cf;font-weight:600}
+h1{font:normal clamp(2rem,5vw,3.5rem)/1.1 Georgia,serif;letter-spacing:-.035em;margin:18px 0}
+h2{font-size:1.15rem;margin:25px 0 10px}
+p{max-width:74ch;color:#c7d3dd}
+.cards,.tables{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{background:#1d2c3c;border-radius:10px;padding:16px;color:#c7d3dd;font-size:.95rem}
+.card b{font-size:1.9rem;color:#fff;display:block;font-variant-numeric:tabular-nums}
+.card:first-child b{color:#96e8cf}
+.tables{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+table{width:100%;border-collapse:collapse}
+td,th{border-bottom:1px solid #3b4a5a;padding:10px 0;text-align:left}
+td:last-child,th:last-child{text-align:right;padding-left:8px}
+th{color:#96e8cf;font-size:.88rem}
+details{margin-top:24px;padding:14px;border:1px solid #415569;border-radius:10px}
+summary{cursor:pointer;font-weight:600}
+@media(max-width:650px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.tables{grid-template-columns:1fr;gap:0}}
+</style></head><body><main>
+<small>Synthetic example · Read-only · No account or network connection</small>
+<h1>Outreach history review</h1>
+<p>Replies are counted once per successful message. Failed attempts stay outside the reply rate and daily totals.</p>
+<div class="cards">
+<div class="card">Reply rate<b>50.0%</b></div>
+<div class="card">Sent<b>6</b></div>
+<div class="card">Replied<b>3</b></div>
+<div class="card">Failed attempts<b>1</b></div>
+<div class="card">Source records<b>8</b></div>
+<div class="card">Pending<b>2</b></div>
+<div class="card">Follow-ups<b>3</b></div>
+<div class="card">Duplicates merged<b>1</b></div>
+</div>
+<div class="tables">
+<section><h2>Source records by role</h2><table><thead><tr><th>Role</th><th>Rows</th></tr></thead><tbody><tr><td>Engineering</td><td>3</td></tr><tr><td>Design</td><td>3</td></tr><tr><td>Operations</td><td>2</td></tr></tbody></table></section>
+<section><h2>Sent per day</h2><table><thead><tr><th>Date</th><th>Sent</th></tr></thead><tbody><tr><td>2026-03-03</td><td>2</td></tr><tr><td>2026-03-04</td><td>2</td></tr><tr><td>2026-03-05</td><td>1</td></tr><tr><td>Unknown date</td><td>1</td></tr></tbody></table></section>
+</div>
+<details open><summary>Review notes · 2 rows flagged</summary>
+<p>Unclassified history rows excluded from totals: 1.
+Missing or invalid dates appear under Unknown date. Unsupported reply flags and malformed follow-up counts contribute zero.</p>
+<p>Repeated sent rows with the same message ID use the earliest valid day, any recorded reply and the highest cumulative follow-up count. Rows without IDs count separately.</p>
+</details></main>
+</body></html>
