@@ -15,9 +15,9 @@ import os
 # only make sense for US-based C2C consultants are marked N/A.
 CLIENTS = {
     "ankush": {
-        "name": "Ankush Singh",
-        "email": "ankushsingh21123@gmail.com",
-        "phone": "+91 8523048480",
+        "name": "Jordan Avery",
+        "email": "jordan.avery@example.com",
+        "phone": "+1 555 0100",
         "linkedin": "https://www.linkedin.com/in/ankush-singh-8b43b3388/",
         "location": "Bengaluru, India",
         "relocation": "No",
