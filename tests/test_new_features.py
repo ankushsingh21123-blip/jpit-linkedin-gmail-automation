@@ -25,10 +25,10 @@ from runlog import export_recruiters_csv, new_run_dir, write_run_log  # noqa: E4
 from store import HISTORY_HEADERS, RECRUITERS_HEADERS, ensure_file, read_all  # noqa: E402
 
 CANDIDATE = {
-    "name": "Ankush Singh",
-    "email": "ankushsingh21123@gmail.com",
-    "phone": "+91 8523048480",
-    "linkedin": "https://www.linkedin.com/in/ankush-singh-8b43b3388/",
+    "name": "Jordan Avery",
+    "email": "jordan.avery@example.com",
+    "phone": "+1 555 0100",
+    "linkedin": "https://www.linkedin.com/in/example-candidate",
     "availability": "Immediate",
     "experience": "2nd-year B.Tech CS student",
 }

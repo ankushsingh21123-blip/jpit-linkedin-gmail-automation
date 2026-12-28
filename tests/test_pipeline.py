@@ -120,22 +120,22 @@ class TestStore(unittest.TestCase):
 
 class TestGmailSender(unittest.TestCase):
     CANDIDATE = {
-        "name": "Ankush Singh",
-        "email": "ankushsingh21123@gmail.com",
-        "phone": "+91 8523048480",
-        "linkedin": "https://www.linkedin.com/in/ankush-singh-8b43b3388/",
+        "name": "Jordan Avery",
+        "email": "jordan.avery@example.com",
+        "phone": "+1 555 0100",
+        "linkedin": "https://www.linkedin.com/in/example-candidate",
         "availability": "Immediate",
         "experience": "2nd-year B.Tech CS student",
     }
 
     def test_build_hook_uses_top_keywords(self):
         jd = "Need Java, Spring Boot and AWS experience for microservices."
-        hook = build_hook(jd, "Ankush Singh")
+        hook = build_hook(jd, "Jordan Avery")
         self.assertIn("Spring Boot", hook)
         self.assertIn("Java", hook)
 
     def test_build_hook_no_keywords(self):
-        hook = build_hook("Great role, apply now.", "Ankush Singh")
+        hook = build_hook("Great role, apply now.", "Jordan Avery")
         self.assertIn("software developer", hook)
 
     def test_compose_email_headers_and_attachment(self):
@@ -154,7 +154,7 @@ class TestGmailSender(unittest.TestCase):
             ensure_file(path, HISTORY_HEADERS)
             append_row(path, HISTORY_HEADERS, {
                 "recruiter_name": "Priya", "recruiter_email": "p@x.com",
-                "role": "Java Developer", "post_url": "", "candidate": "Ankush Singh",
+                "role": "Java Developer", "post_url": "", "candidate": "Jordan Avery",
                 "email_sent_status": "sent", "timestamp": "2026-11-17 10:00:00",
                 "subject": "s", "message_id": "<m>", "followup_count": "0",
                 "last_followup_at": "", "replied": "0",
@@ -162,8 +162,8 @@ class TestGmailSender(unittest.TestCase):
             orig = gmail_sender.HISTORY_FILE
             gmail_sender.HISTORY_FILE = path
             try:
-                self.assertTrue(already_sent("P@x.com", "Ankush Singh"))
-                self.assertFalse(already_sent("other@x.com", "Ankush Singh"))
+                self.assertTrue(already_sent("P@x.com", "Jordan Avery"))
+                self.assertFalse(already_sent("other@x.com", "Jordan Avery"))
             finally:
                 gmail_sender.HISTORY_FILE = orig
 
@@ -181,7 +181,7 @@ class TestFollowupsAndReplies(unittest.TestCase):
             sent_7 = (today - timedelta(days=7)).strftime("%Y-%m-%d %H:%M:%S")
             sent_3 = (today - timedelta(days=3)).strftime("%Y-%m-%d %H:%M:%S")
             base = {"recruiter_name": "X", "role": "Java Developer", "post_url": "",
-                    "candidate": "Ankush Singh", "email_sent_status": "sent",
+                    "candidate": "Jordan Avery", "email_sent_status": "sent",
                     "subject": "s", "message_id": "<m>", "last_followup_at": ""}
             self._seed_history(path, [
                 {**base, "recruiter_email": "due@x.com", "timestamp": sent_7,
@@ -201,7 +201,7 @@ class TestFollowupsAndReplies(unittest.TestCase):
             path = os.path.join(tmp, "h.csv")
             self._seed_history(path, [{
                 "recruiter_name": "Neha", "recruiter_email": "neha@x.com",
-                "role": "Java Developer", "post_url": "", "candidate": "Ankush Singh",
+                "role": "Java Developer", "post_url": "", "candidate": "Jordan Avery",
                 "email_sent_status": "sent", "timestamp": "2026-11-17 10:00:00",
                 "subject": "s", "message_id": "<m>", "followup_count": "0",
                 "last_followup_at": "", "replied": "0",
@@ -217,7 +217,7 @@ class TestFollowupsAndReplies(unittest.TestCase):
 class TestResumeCustomizer(unittest.TestCase):
     def test_extract_sections(self):
         sections = extract_sections("data/sample_resume.docx")
-        self.assertTrue(any("Scal" in s for s in sections["summary"]))
+        self.assertTrue(any("Full-stack" in s for s in sections["summary"]))
         self.assertTrue(len(sections["projects"]) >= 2)
         self.assertTrue(any("React" in s for s in sections["skills"]))
 
@@ -241,7 +241,7 @@ class TestAnalytics(unittest.TestCase):
                 "email_sent_status": "pending", "timestamp": "2026-11-24 10:00:00"})
             append_row(hist, HISTORY_HEADERS, {
                 "recruiter_name": "B", "recruiter_email": "b@x.com",
-                "role": "Java Developer", "post_url": "", "candidate": "Ankush Singh",
+                "role": "Java Developer", "post_url": "", "candidate": "Jordan Avery",
                 "email_sent_status": "sent", "timestamp": "2026-11-24 11:00:00",
                 "subject": "s", "message_id": "<m>", "followup_count": "1",
                 "last_followup_at": "", "replied": "1"})
