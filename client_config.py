@@ -11,14 +11,14 @@ import os
 # ---------------------------------------------------------------------------
 # Candidates
 # ---------------------------------------------------------------------------
-# The hiring task is run for Ankush himself. Work-authorisation fields that
-# only make sense for US-based C2C consultants are marked N/A.
+# This sample runs the pipeline for one fictional candidate. Work-authorisation
+# fields that only make sense for US-based C2C consultants are marked N/A.
 CLIENTS = {
-    "ankush": {
+    "jordan": {
         "name": "Jordan Avery",
         "email": "jordan.avery@example.com",
         "phone": "+1 555 0100",
-        "linkedin": "https://www.linkedin.com/in/ankush-singh-8b43b3388/",
+        "linkedin": "https://www.linkedin.com/in/example-candidate",
         "location": "Bengaluru, India",
         "relocation": "No",
         "work_auth": "N/A - applying as candidate from India (remote)",
@@ -31,7 +31,7 @@ CLIENTS = {
 }
 
 CANDIDATE_ROLES = {
-    "ankush": {
+    "jordan": {
         "primary_role": "Java Developer",
         "search_roles": ["Java Developer", "Full Stack Developer"],
         # Posts containing any of these phrases are excluded (spec 5.1).

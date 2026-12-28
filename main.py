@@ -35,7 +35,7 @@ from store import (
     append_row, ensure_file, read_all,
 )
 
-CANDIDATE_KEY = "ankush"
+CANDIDATE_KEY = "jordan"
 SESSION_FILE = "session.json"
 
 
