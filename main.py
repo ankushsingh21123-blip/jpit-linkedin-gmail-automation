@@ -54,7 +54,7 @@ def _ensure_demo_history():
         "recruiter_email": "neha.patel.recruit@example.com",
         "role": "Java Developer",
         "post_url": "https://www.linkedin.com/posts/neha-patel_java-developer-seed-activity-1",
-        "candidate": "Ankush Singh",
+        "candidate": "Jordan Avery",
         "email_sent_status": "sent",
         "timestamp": sent_at,
         "subject": "Java Developer (C2C) - Java Developer | Available Immediately",

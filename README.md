@@ -94,7 +94,7 @@ cp .env.example .env
 #     as client_secret.json, then run: python gmail_oauth.py --auth
 
 # 3. Put your real resume here (the demo uses data/sample_resume.docx)
-#    clients/ankush_resume.docx
+#    clients/jordan_resume.docx
 
 # 4. Verify everything works without touching LinkedIn or Gmail:
 python -m unittest discover -s tests -v
@@ -131,7 +131,7 @@ are recreated with headers automatically.
   create a Desktop-app OAuth client, save `client_secret.json`, run
   `python gmail_oauth.py --auth` and complete Google's consent screen
   once (tokens go to git-ignored `token.json`).
-- **His resume** — `clients/ankush_resume.docx` (the real resume v16).
+- **His resume** — `clients/jordan_resume.docx` (the real resume v16).
   The demo ships `data/sample_resume.docx`, a small sample.
 - **Gemini API key** (optional) — without it, the customizer uses the
   rule-based fallback, which weaves the JD's top technologies into the
@@ -180,4 +180,4 @@ treat 25 Nov as the working deadline). Working hours if selected:
 - NOT tested live (needs his taps): real LinkedIn login + scrape
   (needs session.json from a manual login), real Gmail send via OAuth
   or SMTP (needs his consent / App Password), real resume file
-  (clients/ankush_resume.docx is empty in the repo — drop resume v16 in).
+  (clients/jordan_resume.docx is empty in the repo — drop resume v16 in).

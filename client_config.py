@@ -26,7 +26,7 @@ CLIENTS = {
         "experience": "2nd-year B.Tech Computer Science, Scaler School of Technology",
         # Path to the candidate's resume, relative to the project root.
         # Drop the real file here; the demo ships a small sample instead.
-        "resume_candidates": ["clients/ankush_resume.docx"],
+        "resume_candidates": ["clients/jordan_resume.docx"],
     },
 }
 
@@ -141,7 +141,7 @@ DEFAULTS = {
     "imap_since_days": 30,       # default IMAP window if no pending mail
     "daily_send_limit": 50,      # safety cap per run
     "min_match_score": 0,        # reject posts scoring below this (0 = off)
-    "sender_name": "Ankush Singh",
+    "sender_name": "Jordan Avery",
 }
 
 
